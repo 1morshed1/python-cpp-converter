@@ -181,10 +181,6 @@ Typical performance improvements seen:
 | Data Structures   | 8-30x faster      | 40-70% less  |
 | File I/O          | 3-15x faster      | 20-50% less  |
 
-## 🤝 Contributing
-
-We welcome contributions! Please see our [Contributing Guidelines](CONTRIBUTING.md) for details.
-
 ### Development Setup
 
 1. Fork the repository
@@ -206,5 +202,3 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ---
 
 ⭐ **Star this repository if you find it helpful!** ⭐
-
-_Made with ❤️ by the Python-to-C++ Converter Team_
